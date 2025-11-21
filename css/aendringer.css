@@ -1,0 +1,121 @@
+.oplysninger {
+  margin-bottom: 7%;
+
+  margin-right: 16%;
+}
+
+.oplysninger input,
+label {
+}
+
+.overskrift_1 {
+  font-size: 1.5rem;
+  color: rgb(0, 0, 0);
+}
+
+.overskrift_2 {
+  font-size: 1.4rem;
+}
+
+.Indtast {
+  margin-bottom: 3%;
+}
+
+.kontaktoplysninger {
+  border: solid black;
+  padding-left: 5%;
+  margin-right: 21%;
+  margin-bottom: 7%;
+  margin-left: -5%;
+  background-color: #ffec74;
+}
+
+#f_name:focus {
+  background-color: #c4f17d;
+}
+
+#l_name:focus {
+  background-color: #c4f17d;
+}
+
+.mailadresse input:focus {
+  border: solid rgb(18, 86, 234);
+  border-width: 0.2rem;
+}
+
+.mailadresse input:invalid {
+  background-color: rgb(255, 162, 162);
+}
+
+.mailadresse input:focus:valid {
+  background-color: #c4f17d;
+}
+
+.frygt {
+  border: solid rgb(0, 0, 0);
+  padding-left: 5%;
+  margin-right: 21%;
+  margin-bottom: 7%;
+  margin-left: -5%;
+  background-color: #ffec74;
+}
+
+legend {
+  margin-bottom: 5%;
+  margin-left: 16%;
+}
+
+.vaelg {
+  margin-bottom: 3%;
+}
+
+.hvadOverlevelse {
+  font-size: 1.2rem;
+  margin-bottom: 2%;
+  font-weight: 500;
+}
+
+textarea {
+  margin-bottom: 5%;
+}
+
+.holdning {
+  border: solid black;
+  padding-left: 5%;
+  margin-right: 21%;
+  margin-bottom: 7%;
+  margin-left: -5%;
+  background-color: #ffec74;
+}
+
+.skriv {
+  padding-left: 5%;
+  margin-right: 21%;
+  margin-bottom: 7%;
+  margin-left: -5%;
+  border: solid black;
+  background-color: #ffec74;
+}
+
+.hvadOverlevelse {
+}
+
+#form-summary {
+  background-color: #b38239;
+  margin-top: 41%;
+  margin-bottom: 39%;
+}
+
+.overskriftregister {
+  font-size: 2rem;
+  margin-bottom: 3%;
+}
+
+.tekstregister {
+  font-size: 1.2rem;
+  margin-bottom: 10%;
+}
+
+.faretvild {
+  font-size: 2rcap;
+}

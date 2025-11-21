@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/custom.css" />
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/general.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/burger.css" />
+  <link rel="stylesheet" href="css/cards.css" />
+  <link rel="stylesheet" href="css/form.css" />
+  <link rel="stylesheet" href="css/aendringer.css">
+  <link rel="icon" type="image/png" href="img/fav.png" />
+  <title>Emergency Site</title>
+</head>
+
+<body id="register">
+  <header>
+    <nav>
+      <div id="logotype-wrapper" class="logo">
+        <a href="index.html"> LOGO-TYPE </a>
+      </div>
+      <ul class="menu">
+        <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
+        <li><a class="menuItem" href="register.html">Indberet</a></li>
+      </ul>
+      <button class="burger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <h1>INDBERET</h1>
+    <section id="form-section">
+      <article id="form-info">
+        <h2 class="overskriftregister">Spørgeskema</h2>
+        <p class="tekstregister">Svar på spørgeskemaet nedenunder</p>
+      </article>
+      <form id="webform">
+
+        <fieldset class="kontaktoplysninger">
+
+          <legend>
+            <h3 class="overskrift_1">Kontaktoplysninger</h3>
+          </legend>
+
+          <h4 class="Indtast">Indtast dine oplysninger</h4>
+
+          <label for="f_name">
+            Fornavn
+          </label>
+          <input id="f_name" name="f_name" type="text">
+
+          <label for="l_name">Efternavn</label>
+          <input id="l_name" name="l_name" type="text">
+
+          <div class="mailadresse">
+            <label for="mail">
+              Email
+            </label>
+            <input id="mail" name="mail" type="email">
+
+          </div>
+        </fieldset>
+
+        <fieldset class="frygt">
+          <legend>
+            <h3 class="overskrift_2">Hvad ville du frygte allermest?</h3>
+          </legend>
+
+          <h4 class="vaelg">Vælg 1 til 2 punkter</h4>
+
+          <label for="stammefolk">
+            <input type="checkbox" id="stammefolk" name="frygt" value="stammefolk">
+            Stammefolket
+          </label>
+
+          <label for="sulte">
+            <input type="checkbox" id="sulte" name="frygt" value="sulte">
+            At sulte
+          </label>
+
+          <label for="hjemve">
+            <input type="checkbox" id="hjemve" name="frygt" value="hjemve">
+            Ikke at kunne finde hjem igen
+          </label>
+
+          <label for="bekymring">
+            <input type="checkbox" id="bekymring" name="frygt" value="bekymring">
+            At dine nærmeste ikke ved hvor du er
+          </label>
+
+          <label for="andet">
+            <input type="text" id="andet" name="frygt">
+            Andet
+          </label>
+
+        </fieldset>
+
+        <fieldset class="skriv">
+          <legend>
+            <h2 class="hvadOverlevelse">Hvad ville du gøre for at overleve?</h2>
+          </legend>
+          <h4>Skriv dit svar herunder</h4>
+          <label for="overlevelse">
+            <textarea name="overlevelse" id="overlevelse" cols="34" rows="6"></textarea>
+          </label>
+        </fieldset>
+
+        <fieldset class="holdning">
+          <legend>
+            <h2>Hvad synes du om</h2>
+          </legend>
+          <label for="kritik">
+
+            <p>Designet</p>
+            <input type="range" id="design" name="design">
+
+            <p>Oplevelsen</p>
+            <input type="range" id="oplevelse" name="oplevelse">
+
+            <p>Ideen</p>
+            <input type="range" id="ide" name="ide">
+
+        </fieldset>
+        </label>
+
+        <label for="bekraeft">
+          <p>Jeg acceptere at de oplysninger jeg
+            har skrevet, er stavet korrekt og er reele
+          </p>
+          <input type="checkbox" id="bekraeft" name="bekraeftelse">
+        </label>
+        <button>Indsend</button>
+
+      </form>
+
+    </section>
+    <section id="form-summary">
+      <h2>Referat
+
+      </h2>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur reiciendis illo aliquam architecto et provident
+        harum rerum dolorem quis voluptates ducimus dicta, corporis dolores! Quam cum saepe non perspiciatis sequi!
+      </p>
+      <article>
+        <p class="placeholder">Opsummering</p>
+      </article>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  </main>
+
+  <footer>
+    <nav class="some">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+    <nav class="another">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+    <nav class="yetanother">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+  </footer>
+  <script src="js/burger.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
